@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pearl Cleaning Company | Premium Property Care</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
+html{scroll-behavior:smooth;}
+body{background:#fff;color:#111;overflow-x:hidden;}
+
+/* NAVIGATION */
+
+header{
+position:fixed;
+width:100%;
+padding:22px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(255,255,255,0.8);
+backdrop-filter:blur(15px);
+z-index:1000;
+}
+
+header h1{font-size:18px;font-weight:600;}
+
+nav a{
+text-decoration:none;
+color:#111;
+margin-left:35px;
+font-weight:500;
+position:relative;
+}
+
+nav a::after{
+content:'';
+position:absolute;
+left:0;bottom:-4px;
+width:0;height:2px;
+background:#111;
+transition:.3s;
+}
+
+nav a:hover::after{width:100%;}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?q=80&w=1920') center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+position:relative;
+}
+
+.hero::after{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.55);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+max-width:900px;
+animation:fadeUp 1.4s ease forwards;
+}
+
+.hero h2{
+font-size:64px;
+font-weight:800;
+margin-bottom:20px;
+letter-spacing:-1px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:35px;
+font-weight:300;
+}
+
+.btn{
+display:inline-block;
+padding:16px 45px;
+background:#fff;
+color:#000;
+text-decoration:none;
+border-radius:50px;
+font-weight:600;
+transition:.3s;
+}
+
+.btn:hover{background:#111;color:#fff;}
+
+/* SECTION */
+
+.section{
+padding:130px 10%;
+text-align:center;
+}
+
+.section h2{
+font-size:46px;
+margin-bottom:25px;
+}
+
+.section p{
+max-width:750px;
+margin:0 auto 60px;
+font-size:18px;
+color:#555;
+}
+
+/* IMAGE BLOCKS (STATIC) */
+
+.image-block{
+height:85vh;
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:#fff;
+position:relative;
+}
+
+.image-block::after{
+content:'';
+position:absolute;
+inset:0;
+background:rgba(0,0,0,0.45);
+}
+
+.image-content{
+position:relative;
+z-index:2;
+max-width:800px;
+}
+
+.image-content h3{
+font-size:48px;
+margin-bottom:20px;
+}
+
+/* SERVICES TABLE */
+
+.service-table{
+width:100%;
+max-width:1000px;
+margin:0 auto;
+border-collapse:collapse;
+}
+
+.service-table th,
+.service-table td{
+padding:18px;
+border-bottom:1px solid #eee;
+text-align:left;
+}
+
+.service-table th{
+font-weight:600;
+}
+
+/* WAITING LIST FORM */
+
+form{
+max-width:600px;
+margin:0 auto;
+}
+
+input,textarea{
+width:100%;
+padding:15px;
+margin-bottom:20px;
+border:1px solid #ddd;
+border-radius:8px;
+font-size:15px;
+}
+
+button{
+width:100%;
+padding:16px;
+border:none;
+border-radius:50px;
+background:#111;
+color:#fff;
+font-weight:600;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{background:#333;}
+
+/* FOOTER */
+
+footer{
+padding:80px 10%;
+background:#111;
+color:#fff;
+text-align:center;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+0%{opacity:0;transform:translateY(30px);}
+100%{opacity:1;transform:translateY(0);}
+}
+
+@media(max-width:768px){
+.hero h2{font-size:36px;}
+.section h2{font-size:32px;}
+.image-content h3{font-size:28px;}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Pearl Cleaning Company</h1>
+<nav>
+<a href="#services">Services</a>
+<a href="#waiting">Waiting List</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="hero-content">
+<h2>Restoring Shine.<br>Elevating Environments.</h2>
+<p>Premium Multi-Service Cleaning & Property Care in Kampala</p>
+<a href="#waiting" class="btn">Join Waiting List</a>
+</div>
+</section>
+
+<section class="image-block" style="background-image:url('https://images.unsplash.com/photo-1581579185169-2b0a5d6d3a91?q=80&w=1920');">
+<div class="image-content">
+<h3>Residential & Commercial Cleaning</h3>
+<p>Deep cleaning, move-in/out services, scheduled maintenance.</p>
+</div>
+</section>
+
+<section class="image-block" style="background-image:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1920');">
+<div class="image-content">
+<h3>Environmental & Property Care</h3>
+<p>Compound slashing, trimming, fumigation & restoration.</p>
+</div>
+</section>
+
+<section class="section" id="services">
+<h2>Service Portfolio</h2>
+
+<table class="service-table">
+<tr><th>Division</th><th>Services Included</th></tr>
+<tr><td>Cleaning Division</td><td>Deep Cleaning, After-Event, Garbage Collection, Iron Sheet Cleaning</td></tr>
+<tr><td>Environmental Care</td><td>Compound Slashing, Flower Trimming, Fumigation</td></tr>
+<tr><td>Specialized Care</td><td>Shoe Cleaning, Dog & Kennel Care, Washing & Ironing</td></tr>
+<tr><td>Corporate Support</td><td>Professional Ushering Services</td></tr>
+</table>
+
+</section>
+
+<section class="section" id="waiting">
+<h2>Pre-Launch Waiting List</h2>
+<p>Secure priority booking before official rollout.</p>
+
+<form name="waiting-list" method="POST" data-netlify="true">
+<input type="hidden" name="form-name" value="waiting-list">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="email" name="email" placeholder="Email Address" required>
+<input type="text" name="service" placeholder="Service Interested In" required>
+<textarea name="expectation" rows="4" placeholder="Your expectations"></textarea>
+<button type="submit">Submit Request</button>
+</form>
+
+</section>
+
+<section class="section" id="contact">
+<h2>Contact Us</h2>
+<p>Email: <a id="companyEmail"></a></p>
+<p>Location: Kampala, Uganda</p>
+<a href="https://wa.me/2567XXXXXXXX" class="btn">Chat on WhatsApp</a>
+</section>
+
+<footer>
+<p>Â© 2026 Pearl Cleaning Company | All Rights Reserved</p>
+</footer>
+
+<script>
+const companyName = "pearlcleaning";
+const email = companyName + "@gmail.com";
+document.getElementById("companyEmail").innerHTML =
+'<a href="mailto:'+email+'">'+email+'</a>';
+</script>
+
+</body>
+</html>
